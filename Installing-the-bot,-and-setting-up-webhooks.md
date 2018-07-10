@@ -11,7 +11,7 @@
 1. If you are familiar with GitHub, clone the repo, and skip to step 5
 2. Either fork this repository (requires a GitHub account), or clone right away
 3. Go to an empty directory and launch the terminal line there. Alternatively, run `cd directoryPath` on terminal (also known as the command prompt on Windows)
-4. Run `git clone git@github.com:jokersus/Earl.git`, and wait for it to finish
+4. Run `git clone git@github.com:jokersus/Teapot.git`, and wait for it to finish
     * If you cloned a .zip package, extract it
 5. Run `npm install`. This will get the dependencies needed to run the bot.
 6. Go to your newly created cloned directory, and find `config.json`
