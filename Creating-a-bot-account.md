@@ -13,4 +13,4 @@ Using a bot client is the preferred way to run the bot, as automating user accou
 > WARNING: Keep your token secure; anyone with access to this token will have access to your bot client. Generate a new one, if your token is compromised.
 
 ***
-### Next: [Installing locally]()
+### Next: [Installing locally](https://github.com/jokersus/Teapot/wiki/Defining-keywords)
