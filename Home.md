@@ -3,6 +3,6 @@ Welcome to the Teapot ★- wiki!
 ## Quick links
 * [Creating a bot account](https://github.com/jokersus/Teapot/wiki/Creating-a-bot-account)
 * Getting a user account token
-* Installing the bot, and setting up webhooks
+* [Installing the bot, and setting up webhooks](https://github.com/jokersus/Teapot/wiki/Installing-the-bot,-and-setting-up-webhooks)
 * Defining keywords
 * Deploying the bot to Heroku
