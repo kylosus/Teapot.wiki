@@ -18,7 +18,7 @@
 
 ![](https://files.catbox.moe/c8e311.png)
 
-7. Enter your bot token,  and the ID of the account you want to get notified on. Your config.json file should now look like this
+7. Enter your bot token,  and the ID of the account you want to get notified on. Your config.json file should now look like this. Read [this](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks), if you don't know how to create a webhook.
 
 ![](https://files.catbox.moe/yztr5d.png)
 
